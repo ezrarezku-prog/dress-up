@@ -29,7 +29,8 @@ private void OnMouseDrag()
 
 private void OnMouseUp ()
     {
-        isDragging = false;
         dragEndedCallback(this);
+        isDragging = false;
+        
     }
 }
