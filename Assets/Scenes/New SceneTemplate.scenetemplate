@@ -17,6 +17,6 @@ MonoBehaviour:
   description: 
   preview: {fileID: 0}
   dependencies: []
-  templatePipeline: {fileID: 0}
+  templatePipeline: {fileID: 11500000, guid: bf0f7eb02791dd348a59eb5ebbeaa47f, type: 3}
   badge: {fileID: 0}
   addToDefaults: 0
