@@ -48,5 +48,8 @@ TagManager:
   - name: snap
     uniqueID: 2943112473
     locked: 0
+  - name: background
+    uniqueID: 989830363
+    locked: 0
   m_RenderingLayers:
   - Default
