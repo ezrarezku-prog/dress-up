@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 58890224143452073}
   - component: {fileID: 7366961609453965269}
   - component: {fileID: 914222218647652892}
+  - component: {fileID: 4582954244421078464}
   m_Layer: 0
   m_Name: Shirt_Prefab
   m_TagString: Untagged
@@ -93,6 +94,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.750996, y: 2.5378447}
   m_EdgeRadius: 0
+--- !u!114 &4582954244421078464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2023816989984170446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc3ac44321a6a614c807f50bd1c0af25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShowHorror
+  normalVisual: {fileID: 0}
+  horrorVisual: {fileID: 0}
 --- !u!1 &4966183803825330144
 GameObject:
   m_ObjectHideFlags: 0

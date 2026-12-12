@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &138499511 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4966183803825330144, guid: d7a9f877ea2922f40830af50a412438b, type: 3}
+  m_PrefabInstance: {fileID: 3741126918832475231}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &177100232
 GameObject:
   m_ObjectHideFlags: 0
@@ -879,6 +884,11 @@ MonoBehaviour:
   draggableObjects:
   - {fileID: 936318785}
   snapRange: 1
+--- !u!1 &1360416746 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5076798780073239037, guid: d7a9f877ea2922f40830af50a412438b, type: 3}
+  m_PrefabInstance: {fileID: 3741126918832475231}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1604427701 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4784310211731804024, guid: 227aeeb11a2612544a88cdcfc0574c31, type: 3}
@@ -1008,9 +1018,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1679264727}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2810a30f0fcfb15459ceac9c665d6e71, type: 3}
+  m_Script: {fileID: 11500000, guid: 0efb03f85a54de8419ea6d93c073fcb7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LoadNightmare
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHorror
 --- !u!1 &1684175525
 GameObject:
   m_ObjectHideFlags: 0
@@ -1241,8 +1251,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1679264732}
-        m_TargetAssemblyTypeName: LoadNightmare, Assembly-CSharp
-        m_MethodName: LoadGame
+        m_TargetAssemblyTypeName: ButtonHorror, Assembly-CSharp
+        m_MethodName: OnToggleClicked
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1465,6 +1475,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Shirt_Prefab
       objectReference: {fileID: 0}
+    - target: {fileID: 4582954244421078464, guid: d7a9f877ea2922f40830af50a412438b, type: 3}
+      propertyPath: horrorVisual
+      value: 
+      objectReference: {fileID: 1360416746}
+    - target: {fileID: 4582954244421078464, guid: d7a9f877ea2922f40830af50a412438b, type: 3}
+      propertyPath: normalVisual
+      value: 
+      objectReference: {fileID: 138499511}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
